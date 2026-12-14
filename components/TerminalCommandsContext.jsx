@@ -672,6 +672,7 @@ I completed a two-week internship as an ICT Assistant. I helped create a PHP cal
                 action: 'output',
                 recognized: true,
                 outputHtml: `<p>Hack Club alum, part of <a href="https://hackclub.com" target="_blank" rel="noopener noreferrer">Hack Club</a>, a global nonprofit network of student hackers and makers.<br />
+Beyond participating in community events, I contributed to the development of internal software and community resources, including writing technical guides and documentation, as well as translating Hack Club's main website into Italian.<br />
 I participated in Midnight, a hackathon in Vienna, and Outpost, a hardware hackathon in San Francisco. Following Outpost, I had the opportunity to exhibit my projects at Open Sauce 2026.</p>`,
             };
         default:
