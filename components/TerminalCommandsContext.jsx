@@ -540,7 +540,7 @@ function getCommandOutput(command, context = {}) {
                 recognized: true,
                 outputHtml: buildTable('Personal Information', [
                     ['Name', 'Gianluca Rainis'],
-                    ['Date of birth', `${new Date('2007-11-23').toLocaleDateString()} (${getDateDiff('2007-11-23')} ago)`],
+                    ['Date of birth', `${new Date('2007-11-23').toLocaleDateString()} (${new Date().getFullYear() - new Date('2007-11-23').getFullYear()} years old)`],
                     ['Nationality', 'Italian'],
                     ['Residence', 'Friuli-Venezia Giulia, Italy'],
                     ['Occupation', 'Student & Developer'],
@@ -588,10 +588,11 @@ function getCommandOutput(command, context = {}) {
                 command: normalizedCommand,
                 action: 'output',
                 recognized: true,
-                outputHtml: `<p>My name is Gianluca Rainis and I am a Computer Science student at the University of Udine. I graduated high school in Computer Science and Telecommunications with a score of 100/100 cum laude.<br />
-I am passionate about everything related to computers, but what I love the most is working at the boundary between hardware and software, where the code directly controls the computer.<br />
-I like working on ambitious projects, especially the ones that allows me to learn by building instead of only studying theory. That mindset led me to create a Z80 development board paired with an RP2040 microcontroller, designing the PCB in KiCad and writing the firmware from scratch. On the software side, I built FreeIdeas, a community platform for sharing project ideas, which pushed me to learn Next.js and React by building something real.<br />
-I have also been practicing judo at a competitive level for several years, specializing in kata. My partner and I competed at the European and World Championships as part of the Italian national team.</p>`,
+                outputHtml: `<p>My name is Gianluca Rainis and I am a Computer Science student at the University of Udine. I graduated from high school with a specialization in Computer Science and Telecommunications, achieving a final score of 100/100 cum laude.<br />
+I am passionate about everything related to computers, but what I enjoy most is working at the intersection of hardware and software, where code directly interacts with the physical world.<br />
+I love tackling ambitious projects, especially those that push me beyond what I already know and allow me to learn through hands-on experience. This mindset led me to build a Z80 development board paired with an RP2040 microcontroller, designing the PCB in KiCad and writing the firmware from scratch. On the software side, I developed FreeIdeas, a community platform for sharing project ideas, which allowed me to explore Next.js and React through practical experience.<br />
+I am also a Hack Club alum, having been part of an international community of young people passionate about computer science and learning by doing. Through this experience, I participated in several hackathons and had the opportunity to exhibit my projects at Open Sauce 2026.<br />
+Outside of technology, I have practiced judo competitively for several years, specializing in kata. My partner and I have represented Italy at both the European and World Championships as members of the Italian national team.</p>`,
             };
         case 'skills --table':
             return {
@@ -670,8 +671,8 @@ I completed a two-week internship as an ICT Assistant. I helped create a PHP cal
                 command: normalizedCommand,
                 action: 'output',
                 recognized: true,
-                outputHtml: `<p>Member of <a href="https://hackclub.com" target="_blank" rel="noopener noreferrer">Hack Club</a>, a global nonprofit network of student hackers and makers.<br />
-I've taken part in Midnight, a hackathon in Vienna, and Outpost, a hardware hackathon in San Francisco, where I later exhibited my projects at Open Sauce 2026.</p>`,
+                outputHtml: `<p>Hack Club alum, part of <a href="https://hackclub.com" target="_blank" rel="noopener noreferrer">Hack Club</a>, a global nonprofit network of student hackers and makers.<br />
+I participated in Midnight, a hackathon in Vienna, and Outpost, a hardware hackathon in San Francisco. Following Outpost, I had the opportunity to exhibit my projects at Open Sauce 2026.</p>`,
             };
         default:
             return {
